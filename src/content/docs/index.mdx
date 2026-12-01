@@ -1,0 +1,21 @@
+---
+title: 博客与知识库
+description: 盒饭档案馆收录学习笔记、个人随笔和项目实践。
+tableOfContents: false
+sidebar:
+  label: 首页
+  order: 0
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+这里收录我想反复查阅的知识、日常写下的想法，以及动手做项目时留下的记录。
+
+## 浏览内容
+
+<CardGrid>
+	<LinkCard title="知识库" href="./知识库/" description="查阅技术概念、学习笔记和工具用法。" />
+	<LinkCard title="个人随笔" href="./随笔/" description="阅读日常观察和写作心得。" />
+	<LinkCard title="项目记录" href="./项目/" description="查看项目的实现过程、取舍和复盘。" />
+	<LinkCard title="关于" href="./about/" description="了解这个站点及内容的组织方式。" />
+</CardGrid>

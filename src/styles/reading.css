@@ -1,0 +1,35 @@
+:root {
+	--sl-font: system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC',
+		'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
+	--sl-color-accent-low: #142e2c;
+	--sl-color-accent: #48b7a7;
+	--sl-color-accent-high: #b3e4da;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #d8efe9;
+	--sl-color-accent: #176d60;
+	--sl-color-accent-high: #124b42;
+}
+
+/* Match the desktop breakpoints of Starlight's chapter navigation and table of contents. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar][data-reading-chapters-collapsed] {
+		--sl-content-inline-start: 0rem;
+	}
+
+	:root[data-reading-chapters-collapsed] nav:has(> #starlight__sidebar) {
+		display: none;
+	}
+}
+
+@media screen and (min-width: 72rem) {
+	:root[data-reading-outline-collapsed] .right-sidebar-container {
+		display: none;
+	}
+
+	:root[data-reading-outline-collapsed] .main-pane {
+		width: 100%;
+		--sl-content-margin-inline: auto;
+	}
+}
